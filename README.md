@@ -19,6 +19,18 @@ In this exercise, you will:
 1. Learn different interaction options to develop and plan with GitHub Copilot.
 1. Use Copilot to summarize and review your pull request.
 
+## Tech stock console app
+
+The separate C# console app requires the .NET 10 SDK and internet access:
+
+```sh
+dotnet run --project TechStocks
+```
+
+It ranks this fixed watchlist by percentage change between the latest two available daily closes: AAPL, MSFT, NVDA, GOOGL, AMZN, META, AVGO, ORCL, ADBE, and CRM. The five highest changes are shown, even if they are negative. This is a watchlist ranking, not a screener of the entire technology sector.
+
+Prices come from the public [Stooq](https://stooq.com/) daily CSV service, without an API key. Data may be delayed or reflect an in-progress session; weekends and holidays normally show the last trading session. The app reports an error instead of a partial ranking if data is unavailable or the trading dates do not match.
+
 ### How to start this exercise
 
 Simply copy the exercise to your account, then give your favorite Octocat (Mona) **about 20 seconds** to prepare the first lesson, then **refresh the page**.
